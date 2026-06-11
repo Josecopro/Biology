@@ -1,0 +1,16 @@
+npts 159 96 135                      # num.grid points in xyz
+gridfld swissmodel04_sup_h.maps.fld  # grid_data_file
+spacing 1.000                        # spacing(A)
+receptor_types N OA SA C NA HD A     # receptor atom types
+ligand_types N OA SA C A             # ligand atom types
+receptor swissmodel04_sup_h.pdbqt    # macromolecule
+gridcenter 70.64649999999999 30.964000000000002 110.818 # xyz-coordinates or auto
+smooth 0.5                           # store minimum energy w/in rad(A)
+map swissmodel04_sup_h.N.map         # atom-specific affinity map
+map swissmodel04_sup_h.OA.map        # atom-specific affinity map
+map swissmodel04_sup_h.SA.map        # atom-specific affinity map
+map swissmodel04_sup_h.C.map         # atom-specific affinity map
+map swissmodel04_sup_h.A.map         # atom-specific affinity map
+elecmap swissmodel04_sup_h.e.map     # electrostatic potential map
+dsolvmap swissmodel04_sup_h.d.map              # desolvation potential map
+dielectric -0.1465                   # <0, AD4 distance-dep.diel;>0, constant

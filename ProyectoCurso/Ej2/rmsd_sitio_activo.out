@@ -1,0 +1,14 @@
+# Referencia: 4uwh.pdb  (chain A)
+# Residuos sitio activo: 612 614 618 634 636 644 670 682 683 684 685 687 689 747 750 758 760 761
+# Seleccion backbone: protein and chain A and resid 612 614 618 634 636 644 670 682 683 684 685 687 689 747 750 758 760 761 and name N CA C O
+# Seleccion sidechain: protein and chain A and resid 612 614 618 634 636 644 670 682 683 684 685 687 689 747 750 758 760 761 and sidechain
+#
+Estructura	Archivo	RMSD_backbone	N_backbone	RMSD_sidechain	N_sidechain
+3ihy	3ihy_sup.pdb	0.45882	72	0.70527	81
+3ls8	3ls8_sup.pdb	0.31717	72	0.57769	81
+4oys	4oys_sup.pdb	0.30077	72	0.68718	81
+4uwf	4uwf_sup.pdb	0.27794	72	0.71859	81
+4uwg	4uwg_sup.pdb	0.28907	72	0.71030	81
+4uwk	4uwk_sup.pdb	0.31722	72	0.83489	81
+4uwl	4uwl_sup.pdb	0.26697	72	0.68166	81
+5anl	5anl_sup.pdb	0.28409	72	0.55039	81

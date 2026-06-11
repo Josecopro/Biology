@@ -1,0 +1,10 @@
+receptor = /home/josecoprolovespenguins/Documents/Biology/Final/docking/pk6_protein.pdbqt
+center_x = 19.512
+center_y = 3.869
+center_z = 45.714
+size_x = 25
+size_y = 25
+size_z = 25
+exhaustiveness = 16
+num_modes = 9
+energy_range = 4

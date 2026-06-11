@@ -1,0 +1,100 @@
+{
+  "pocket_identity_pct": 40.0,
+  "pocket_identity_conserv_pct": 60.0,
+  "total_residues": 25,
+  "identical": 10,
+  "conservative": 5,
+  "different": 10,
+  "mismatches": [
+    {
+      "residue": "Leu74",
+      "mek1": "L",
+      "pk6": "I",
+      "type": "conservative"
+    },
+    {
+      "residue": "Ile87",
+      "mek1": "H",
+      "pk6": "D",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Phe86",
+      "mek1": "S",
+      "pk6": "L",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Met93",
+      "mek1": "V",
+      "pk6": "F",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Val94",
+      "mek1": "M",
+      "pk6": "V",
+      "type": "conservative"
+    },
+    {
+      "residue": "Leu104",
+      "mek1": "K",
+      "pk6": "N",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Ile141",
+      "mek1": "I",
+      "pk6": "L",
+      "type": "conservative"
+    },
+    {
+      "residue": "Phe143",
+      "mek1": "M",
+      "pk6": "F",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Leu154",
+      "mek1": "V",
+      "pk6": "I",
+      "type": "conservative"
+    },
+    {
+      "residue": "Ile155",
+      "mek1": "L",
+      "pk6": "K",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Leu160",
+      "mek1": "R",
+      "pk6": "N",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Ile184",
+      "mek1": "H",
+      "pk6": "N",
+      "type": "conservative"
+    },
+    {
+      "residue": "Met185",
+      "mek1": "K",
+      "pk6": "Y",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Phe209",
+      "mek1": "F",
+      "pk6": "L",
+      "type": "non-conservative"
+    },
+    {
+      "residue": "Met230",
+      "mek1": "M",
+      "pk6": "R",
+      "type": "non-conservative"
+    }
+  ]
+}

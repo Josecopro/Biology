@@ -1,0 +1,227 @@
+CLUSTAL O(1.2.4) multiple sequence alignment
+
+
+OXC65545.1              -------------MSHALLLRLFLSPYFSISIAMQYLKTYPDSVGISHYLCWRMKRMP-A	46
+XP_028891055.2          MASHGGTQAPVGSSSEFSELSSTNTATFGLSK----HLSIPIFVKIRSLESSHPF-KPAT	55
+KHC83432.1              MATLSQP--------QSALPKTKIATTFGLSK----DLKSPISVKVCYLECTRNNVSLVP	48
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              ------------------------------------------------------------	0
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            ----------------------MEAFTFAVST----QVDFPIHVKIGSLEGKQKQ---IP	31
+                                                                                    
+
+OXC65545.1              EEVEFYWPQICHLLLTYPTQSNALESFIIARAEESTH---------------SAMLTFWF	91
+XP_028891055.2          SSAKYKNPDLFKVLSQISPCS---DLFVKVEVLDGNN-NILVPPMQTPYKQFTGNKRVWD	111
+KHC83432.1              LSTKFEDPIVFKKLSQIYKNS---DLFVEIRVYDGKNNNLISTPVRTSYKAFNNKGRTWN	105
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              ------------------------------------------------------------	0
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            LSVLYKRPDLRHIGSIQNPTS---DLFVTVQLWSDS--KQLGVPMQTSYKSFKS-VRAWN	85
+                                                                                    
+
+OXC65545.1              MQAALRDLI-PTRQTDPVPFAICQRVLHR-----CHAIIFGDPPEPSRSPYRSLPHSPSS	145
+XP_028891055.2          AVLKLPINYNQASFETYVKFTLYEIVET-------KPAFFAEGTLS------LFNHENGS	158
+KHC83432.1              QQLKLNIDYNQISIDAYLKFSICEIIDT-------KPSVFGVSYLS------LFSHDSST	152
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              ----------------------------------------------------MFDEDN-Q	7
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            EWLQMPISIKDAPLRCQLAITIWDLSPFGGQGADGHYIPFGGTTVP------LFDEDG-K	138
+                                                                                    
+
+OXC65545.1              SALGRLSSIPGSGSSSTFIQIDEGQRQGQG--------------LGQGRVNPH--AAAAL	189
+XP_028891055.2          LR---------KGTYKVPIFRE-EQEFV-----------------N-------YKDHKCT	184
+KHC83432.1              LR---------SGSHKIPVFME-DDPQ-------------YSKNIQYGTL-------TGL	182
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              VQ---------KGRQKCLVHRY-KNADGTDNSTTPALVSTKKKTTRKGEVPPLDKDAEEL	57
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            LK---------TGRQKCKVYRH-KAADGFSSTTTPSTPPPKRRKNNASDALGPSVDEMEL	188
+                                                                                    
+
+OXC65545.1              VGMGVMFAG-IPGMPALVPLVGEWALIQGRRPMDDLTSGRDRVEVDTGGGADVRPEKMER	248
+XP_028891055.2          TELERKLIDYENGV---VT-KEAWLDSLSLPIVERL-------KHE----EK--------	221
+KHC83432.1              TDLEKRLIDYENGM---YP-RLNWLDKMVLPKVDAT-------FLK--------------	217
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              ERMETLFKKHEMGE---IP-RVDWLDQMVFRSFEKR-------GLQ----AAKSSMKMLQ	102
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            ERVEVLIKKHEMGE---LP-RIDWMDQMVFRQLEKL-------KLN----AEEAARKRAI	233
+                                                                                    
+
+OXC65545.1              RRKENENERGEEKEDSESEEEDGRAPSNGSIQGQGYKSNVKFPKSTVNLAITGPAQTTPN	308
+XP_028891055.2          ----------------------------KPDLDAPYHLFVELPNFSLPIVFSDVTYELPN	253
+KHC83432.1              ----------------------------TNNKDHDYYLYIELPQFEFPIVYSDIIYQIPT	249
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              RQR-------AINGENDPDNQDGENKD-GRPGQSTFLLNVELPRFDFPVVFADHEYDPPP	154
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            RLK------AAKNKAPEPPGADGVNSDEEEIDDENFVLYIEFPRFDHPIVWTDHQYPPPP	287
+                                                                                    
+
+OXC65545.1              LYSPPRSPSAVPPFSAIDMSDEKVREKEKNGGISSRRKGSDPFGQLFNDRSPTPPKSAHQ	368
+XP_028891055.2          PAVNL-----LPNDYV-DKP----------------------------------------	267
+KHC83432.1              IEPITETTSKIPPDDT-LNS----------------------------------------	268
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              ISAFQNLS-VSQA-SL-ANR----------------------------------------	171
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            VSSYSQNASANPN-AT-LKP----------------------------------------	305
+                                                                                    
+
+OXC65545.1              PFHSVPSLPRSSSYNPYHYQGGPPTAEAILATYSFSAQRQLLTSHYCRSEVRFLLLLEDI	428
+XP_028891055.2          -----------------------------------------------QQT-----NNETA	275
+KHC83432.1              -----------------------------------------------------NIIINSI	275
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              -----------------------------------------------QPEVHYGPGINAV	184
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            -----------------------------------------------VPEVRFGPGIEGA	318
+                                                                                    
+
+OXC65545.1              SNRLLVIPKPARVSALRAELTSLNHNLPAEVCMPLWCTADHTLSPSSSSSTLNPSPASGS	488
+XP_028891055.2          GAMVLTSVELTPKK----------------LYDPDF------------------------	295
+KHC83432.1              DIPMATSHDPSIMK----------------VYDPDF------------------------	295
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              GE-SSSVPGRRLIK----------------VYDPEV------------------------	203
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            -------DGDGVIR----------------IYDPEV------------------------	331
+                                                                                    
+
+OXC65545.1              NNPSSSAKNRAYHPRGSAVPGGHSRVVRISPGDS-VVLNSAERAP-----YLLHVEILQG	542
+XP_028891055.2          ----DLITLHTFNTEEGSVPGGAGVLGQTSSGVRPAPMDPIEKKFSILSTSINNNSLLDK	351
+KHC83432.1              ----HITANNH-------------------LNPNATTFDPVELKYRKLERNIDNNTILDK	332
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              ----GHRD------------------------------NPAEAKHRRLFRSSYRHGIIDK	229
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            ----GQTG------------------------------NPCEDKHRRLIRS-HRTGIMDR	356
+                                                                                    
+
+OXC65545.1              DLNFDPTRRENRELLKKIVVAEDRKRRKRDGTLGVGGDGREAGSGARVRNAGYNNGRQEW	602
+XP_028891055.2          EVKPSPQDR--DELGK-ILRKPSSA------------------------PLADHEKRMLW	384
+KHC83432.1              ELKPTPQLR--DELLR-IMIKPSNA------------------------ELTDNEKNLIW	365
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              NLKPNAKVR--DELNL-IMSYSPTH------------------------VLTPEEADLVW	262
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            DLKPNPKIR--DELNV-IVSYEPTQ------------------------DLTAEEKDLVW	389
+                                                                                    
+
+OXC65545.1              GLGSKKGKGKGE----------------------------------GFGSLMP-------	621
+XP_028891055.2          KYRYFFSKNYGQEDAQTAAVPSQSQRQFLTKFLKCFNWENEQELDHAMKEILPY-WSVEK	443
+KHC83432.1              KFRYYFSKNNSGNDPS-----NKSVKSFLPKFLRSINWENDYELDHTFKEIIPFYWSVDK	420
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              KFRYHLTRDK----------------RALTKFVKSVNWRDQGEARQAIQ-VLGR-W--TA	302
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            RFRYYLTREK----------------RALTKFVKSVNWRDAGEAQQAVE-ILPK-W--TE	429
+                                                                                    
+
+OXC65545.1              ----DSIPAIPPSPSPASASISNSSKPPSQPPSQPPSQPPSQPPLTTTTTPGTPKPTPPE	677
+XP_028891055.2          IDMGDALELLSNQFNPYNL-----T------------AALRRRLVDTKGASGREINTS-E	485
+KHC83432.1              LQIGDALELLGDYFNPYTL-----G------------KPAYQDD---SMTSKSSKMKS-D	459
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              IDVDDALELLGPSFDNS-------------------------------------------	319
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            IDVDDALELLGPTFDNT-------------------------------------------	446
+                                                                                    
+
+OXC65545.1              EMDLVEQLYGT-----------LSVHDEIPDLSEIIPLPSGPKNRDLDMKAWDRGSPVPG	726
+XP_028891055.2          EQ-KIEKIFNYAMRLREFAVDRLKIASADELLLYLLQLVQA-----LKYETLEDGDA---	536
+KHC83432.1              EK-RFIKIYKNVCFLRKLAVERLKLANSEELLLYLLQLVQA-----LKYEALIYEKSPPF	513
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              -------------AVRSYAVDRLRKADDKELLLYLLQLVQA-----LKYEHISADS----	357
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            -------------TVRSYAVDRLRKADDEELLLYLLQLVQA-----LKYEENSRG-----	483
+                                                                                    
+
+OXC65545.1              -------------RITSSGVGVDAGAGISAGMMGDVGQWMASPTGTATGSEIGKSGPSTP	773
+XP_028891055.2          ------------PLAKAPLAKFLILRSVESGMLGNFFYWYVKVENEDQLNASDTAAHSKV	584
+KHC83432.1              CERSDQIEDNASSTLKSPLADFLIERAVENENLGNFFYWYVKVENEDQLNNPHVDGP---	570
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              ---------EEESSQDSSLARFLIQRAAANFLLGNYFHWYLMVECDDASPEQGIDN----	404
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            ------------AAHDSSLANFLITRAANNFKLGSYLHWYLMVECDDTSPGTLSTQ----	527
+                                                                                    
+
+OXC65545.1              GFPSAKSGFTSPSPPSSSPFTPGLVQAQGQSPSTPGPKRAITLEDYSERMRTAAVMLAQL	833
+XP_028891055.2          ---------------------------------VNGAIYGVVLNKYIEKLRTH-------	604
+KHC83432.1              -----------------------------------IKIYMDILNRYIELLKAH-------	588
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              -----------------------------------RNIYRKVAYDFMAELVKQ-------	422
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            -----------------------------------RRLFARVEYYFMAELEQV-------	545
+                                                                                    
+
+OXC65545.1              NASLVPNAPENQSG-GGWIPGTGWIRTPGGGGGGGGGGGEETGGKPDGSAGGKLKLAAAQ	892
+XP_028891055.2          -------CSKRKLPHYKYLKRQIAFIKKLTGLV------EK--------I--RTTFKRNE	641
+KHC83432.1              -------CHENRLPYYKHLKHQIWFIKKLTSLV------EL--------L--RASFKKNE	625
+4ph4                    ------------------------------------------------------------	0
+EXK98635.1              -----PDGQETR----KTLLRQAELVAI---LS------RI--------A--QEVKTSNE	454
+EQL33006.1:642-820      ------------------------------------------------------------	0
+KAH1492776.1            -------SPEHR----KTLLRQGELVAV---LT------KI--------A--KDIRFARE	575
+                                                                                    
+
+OXC65545.1              AAAIRERIMLEMMALEEERVERMTDRPPGADVPIPTAETSGGGESGHEHDHEHGTAEDEG	952
+XP_028891055.2          ATAKKVQYLREYLAD--PS-NEMLSFPDPFPLPLDPSVIICG------------------	680
+KHC83432.1              ATAKKVEYLREYLAN--SG-NELLKFPEPFPLPLDPSVMICG------------------	664
+4ph4                    ---KKNERLQALLGD--NE-KMNLSDVELIPLPLEPQVKIRG------------------	36
+EXK98635.1              SIPKKVDRVKHFLAD--PK-NELLSFDPPLPMPLDPSVLITS------------------	493
+EQL33006.1:642-820      ------------------------------------EILITG------------------	6
+KAH1492776.1            TRPLKIEKLKKYLKD--PK-NELVHIDPPLPLPLDPEVSVTG------------------	614
+                                                                 .                  
+
+OXC65545.1              IVRRELNKADPSAAVFRESWSAKKSRIRA-------------GSPWG--HLANWDVISVI	997
+XP_028891055.2          CYP-------EESSVFKSSLAPLKITFKTITNYKDRSLSSHSSQIFGGAKKHKYGKYPLM	733
+KHC83432.1              CYP-------EESSVFKSSLAPLKITLKTIEKKKHG---HATSQLFG--KRSRYGKYPLM	712
+4ph4                    IIP-------ETATLFKSALMPAQLFFKTE----------------------DGGKYPVI	67
+EXK98635.1              IIP-------DQTVVFKSSLNPFKCTFRTT----------------------TGSSYAII	524
+EQL33006.1:642-820      CFA-------EGSNVFKSSLSPLLINFKLS----------------------DGRKYPVI	37
+KAH1492776.1            CFP-------EESNVFKSSLSPLHITFKTS----------------------EGRKYPIL	645
+                                    : :*:.:       ::                              ::
+
+OXC65545.1              VKTGADLRQEQLATQLIERFSRIWKEENCDCWARFFRILITGETSGLVETVTDAVSVHSI	1057
+XP_028891055.2          FKIGDDLRQDQLVIQIINLMDQLLKNENLDLKLTPYKILATSPIAGLIQFVENETL-DAV	792
+KHC83432.1              FKIGDDLRQDQLVIQIIDLMDQLLKNENLDLKLTPYKILATSPISGLIQFVPNETL-DSI	771
+4ph4                    FKHGDDLRQDQLILQIISLMDKLLRKENLDLKLTPYKVLATSTKHGFMQFIQSVPV-AEV	126
+EXK98635.1              FKLGDDLRQDQLVIQIITLMDQLLQKENLDLKLSPYKILATSTSAGASQFVQSQSL-SSI	583
+EQL33006.1:642-820      FKVGDDLRQDQLVIQIISLMDRLLQKENLDLKLTPYRIIATGANAGAMQFIPSTSL-SAA	96
+KAH1492776.1            FKVGDDLRQDQLVIQIIILMDRLLQKENLDLKLTPYRILATNATAGAVQFIPSTSL-SAV	704
+                        .* * ****:**  *:*  :.:: ::** *     :::: *.   *  : : .       
+
+OXC65545.1              KKGEYAKRLA--EGG-------------PIGHVSLM------------------------	1078
+XP_028891055.2          LTATYDST------GTNTNSQTNTPANGILRYLQLHSRKLHHEEPESQSVLGKKKNSI--	844
+KHC83432.1              LSKTYPTSVTYSGGGETSDVPPSVSNNGILNYLRLHSQEQQSEEPISKSILSTNTSQSNT	831
+4ph4                    LDT----------------------EGSIQNFFRKY------------------------	140
+EXK98635.1              ANKF--------------------KNNPALAYLKIN------------------------	599
+EQL33006.1:642-820      SAKY--------------------KG-SILAYLRAN------------------------	111
+KAH1492776.1            SAKY--------------------K--SVLAYLQAN------------------------	718
+                                                       ..                           
+
+OXC65545.1              -----DHYVNTFGKPDSGRFARAQRNFIRSLAGYSIITYLLQIKDRHNGNILVDQDGHLI	1133
+XP_028891055.2          ----PSQEQEHAISSDLGVSPVVMDNYVKSCAGYCVITYLLGVGDRHLDNLLLSPNGKFW	900
+KHC83432.1              EIPVLPRQPKPTITSDLGVSPILMDNYVKSCAGYCVITYILGVGDRHLDNLLLSPNGKFW	891
+4ph4                    ---------APSENGPNGISAEVMDTYVKSCAGYCVITYILGVGDRHLDNLLLTKTGKLF	191
+EXK98635.1              ---------NPDDNQPLGVRQETLDTYVRSCAGYCVITYILGVGDRHLENLLLAPDGHFF	650
+EQL33006.1:642-820      ---------NPDDNEPLGVRKETMDTYIKSCAGYCVITYLLGVGDRHLDNLLIAPDGHFF	162
+KAH1492776.1            ---------NPDENEPLGVRKETMDTYVKSCAGYCVITYLLGVGDRHLENLLLAPDGHFF	769
+                                     .   *       .:::* ***.:***:* : ***  *:*:   *:: 
+
+OXC65545.1              HIDFGFMLSNSPGNMGFEAAPFKMLMEYVDIMGGLDSPGYAYFKKLFKEGFEAARKHSDS	1193
+XP_028891055.2          HADFGYILGRDPKPFP---PLMKLPIQVVDGMGGMTHENFNIFKNYCFITYTTLRRNSNL	957
+KHC83432.1              HADFGYILGRDPKPFP---PLMKLPIQVIDGMGGLHHENYNVFKSYCFITYTTLRKNSNL	948
+4ph4                    HIDFGYILGRDPKPLP---P----------------------------------------	208
+EXK98635.1              HADFGYILGRDPKPFA---PLMKLSKEMVDCMGGVNSEYYKQFKQYCFLAFTALRKNSNL	707
+EQL33006.1:642-820      HADFGFILGRDPKPFA---P----------------------------------------	179
+KAH1492776.1            HADFGFILGRDPKPFA---PMMKLCKEMVEGMGGTTSPQYLQFKQYCFTAYTTLRKSANL	826
+                        * ***::*...*  :                                             
+
+OXC65545.1              LITIVELMQKNSKLDCFALFGDQTAAHFRERFQLGLTTQAVDAYLERLIVTSTGSNYTKL	1253
+XP_028891055.2          ILNLFQLMLNANIP-DIQIDPKRAVEKVQEKFALEMTEEMAILHFQNLIIDSVNAFLPVV	1016
+KHC83432.1              ILNLFQLMLDANIP-DIQFDPSRVIEKVQEKFCLQMTEEEAILHFQNLINDSVNAFLPVV	1007
+4ph4                    ------------------------------------------------------------	208
+EXK98635.1              ILNLFSLMVDANIP-DIRLEPDKAVFKVRDRFHLELSEEEALSHFDRIIEEAQTSYAPVV	766
+EQL33006.1:642-820      ------------------------------------------------------------	179
+KAH1492776.1            ILNLFSLMVDANIP-DIRVEPDKAVFKVKERFHLEMTEEEAIRHFEQLIGDSVNAIFGVV	885
+                                                                                    
+
+OXC65545.1              YDTFQYYSQGVL-	1265
+XP_028891055.2          IDALHSLAQYWRA	1029
+KHC83432.1              IDRLHSLAQYWRA	1020
+4ph4                    -------------	208
+EXK98635.1              IDKLHEWAQAFRA	779
+EQL33006.1:642-820      -------------	179
+KAH1492776.1            IDRLHEFVQGWRA	898
+                                     

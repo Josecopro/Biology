@@ -1,0 +1,540 @@
+MODEL 1
+REMARK VINA RESULT:      -6.9      0.000      0.000
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      23.378   8.765  78.658  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      17.957  13.103  79.230  0.00  0.00    -0.049 SA
+ATOM      3  N           0      16.324  12.750  77.258  0.00  0.00    -0.228 NA
+ATOM      4  C           0      21.944  10.909  77.755  0.00  0.00     0.102 A 
+ATOM      5  C           0      19.583  11.167  78.194  0.00  0.00    -0.015 A 
+ATOM      6  C           0      20.763  11.639  77.622  0.00  0.00     0.040 A 
+ATOM      7  C           0      18.362  11.922  78.055  0.00  0.00     0.043 A 
+ATOM      8  C           0      21.944   9.706  78.461  0.00  0.00     0.057 A 
+ATOM      9  C           0      19.582   9.965  78.900  0.00  0.00     0.014 A 
+ATOM     10  C           0      17.380  11.876  77.088  0.00  0.00     0.051 A 
+ATOM     11  C           0      20.763   9.234  79.034  0.00  0.00     0.026 A 
+ATOM     12  C           0      16.522  13.447  78.355  0.00  0.00     0.174 A 
+ATOM     13  C           0      17.359  10.990  75.906  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      23.398  11.552  77.018  0.00  0.00     0.260 S 
+ATOM     15  O           0      24.436  11.631  78.034  0.00  0.00    -0.200 OA
+ATOM     16  O           0      23.642  10.796  75.799  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      22.919  13.136  76.595  0.00  0.00    -0.313 N 
+ATOM     18  H           0      22.009  13.256  76.134  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      23.392  14.282  77.384  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      22.313  15.347  77.435  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      22.749  16.497  76.722  0.00  0.00    -0.399 OA
+ATOM     22  H           0      23.469  16.897  77.238  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      15.716  14.419  78.886  0.00  0.00    -0.306 N 
+ATOM     24  C           0      14.903  14.308  80.027  0.00  0.00     0.219 C 
+ATOM     25  O           0      14.760  13.332  80.756  0.00  0.00    -0.274 OA
+ATOM     26  C           0      14.159  15.591  80.308  0.00  0.00     0.117 C 
+ATOM     27  H           0      15.724  15.305  78.387  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:      -6.9      3.266      4.906
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      22.903  15.176  76.783  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      17.328  11.055  76.098  0.00  0.00    -0.049 SA
+ATOM      3  N           0      16.493  10.296  78.424  0.00  0.00    -0.228 NA
+ATOM      4  C           0      21.720  12.723  77.004  0.00  0.00     0.102 A 
+ATOM      5  C           0      19.338  12.455  77.308  0.00  0.00    -0.015 A 
+ATOM      6  C           0      20.608  11.896  77.166  0.00  0.00     0.040 A 
+ATOM      7  C           0      18.189  11.600  77.477  0.00  0.00     0.043 A 
+ATOM      8  C           0      21.561  14.109  76.983  0.00  0.00     0.057 A 
+ATOM      9  C           0      19.180  13.841  77.287  0.00  0.00     0.014 A 
+ATOM     10  C           0      17.601  11.097  78.619  0.00  0.00     0.051 A 
+ATOM     11  C           0      20.291  14.667  77.125  0.00  0.00     0.026 A 
+ATOM     12  C           0      16.257  10.204  77.134  0.00  0.00     0.174 A 
+ATOM     13  C           0      18.045  11.336  80.007  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      23.290  11.965  76.828  0.00  0.00     0.260 S 
+ATOM     15  O           0      23.803  12.268  75.500  0.00  0.00    -0.200 OA
+ATOM     16  O           0      24.079  12.314  77.999  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      22.901  10.304  76.901  0.00  0.00    -0.313 N 
+ATOM     18  H           0      22.395   9.893  76.107  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      23.757   9.382  77.661  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      22.938   8.700  78.741  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      23.043   7.289  78.594  0.00  0.00    -0.399 OA
+ATOM     22  H           0      23.786   7.120  77.991  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      15.254   9.507  76.514  0.00  0.00    -0.306 N 
+ATOM     24  C           0      15.094   8.111  76.481  0.00  0.00     0.219 C 
+ATOM     25  O           0      15.812   7.260  76.994  0.00  0.00    -0.274 OA
+ATOM     26  C           0      13.865   7.709  75.701  0.00  0.00     0.117 C 
+ATOM     27  H           0      14.564  10.080  76.035  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:      -6.6      2.682      3.030
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      23.587  12.322  77.273  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      17.087  11.978  79.755  0.00  0.00    -0.049 SA
+ATOM      3  N           0      15.503  10.993  77.966  0.00  0.00    -0.228 NA
+ATOM      4  C           0      20.984  13.152  77.241  0.00  0.00     0.102 A 
+ATOM      5  C           0      19.167  11.751  77.999  0.00  0.00    -0.015 A 
+ATOM      6  C           0      19.622  12.960  77.472  0.00  0.00     0.040 A 
+ATOM      7  C           0      17.759  11.553  78.237  0.00  0.00     0.043 A 
+ATOM      8  C           0      21.892  12.134  77.538  0.00  0.00     0.057 A 
+ATOM      9  C           0      20.075  10.735  78.296  0.00  0.00     0.014 A 
+ATOM     10  C           0      16.770  11.049  77.418  0.00  0.00     0.051 A 
+ATOM     11  C           0      21.437  10.926  78.064  0.00  0.00     0.026 A 
+ATOM     12  C           0      15.551  11.457  79.195  0.00  0.00     0.174 A 
+ATOM     13  C           0      16.944  10.572  76.030  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      21.498  14.691  76.580  0.00  0.00     0.260 S 
+ATOM     15  O           0      22.187  15.435  77.624  0.00  0.00    -0.200 OA
+ATOM     16  O           0      22.177  14.423  75.322  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      20.009  15.458  76.249  0.00  0.00    -0.313 N 
+ATOM     18  H           0      19.225  14.872  75.938  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      19.643  16.691  76.962  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      20.007  17.896  76.115  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      21.395  18.170  76.254  0.00  0.00    -0.399 OA
+ATOM     22  H           0      21.750  17.528  76.891  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      14.518  11.576  80.086  0.00  0.00    -0.306 N 
+ATOM     24  C           0      13.787  10.528  80.672  0.00  0.00     0.219 C 
+ATOM     25  O           0      13.931   9.323  80.499  0.00  0.00    -0.274 OA
+ATOM     26  C           0      12.723  11.047  81.609  0.00  0.00     0.117 C 
+ATOM     27  H           0      14.272  12.530  80.336  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:      -6.4      4.369      8.094
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      13.452  10.638  80.403  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      20.353  10.612  79.451  0.00  0.00    -0.049 SA
+ATOM      3  N           0      20.923  11.391  77.054  0.00  0.00    -0.228 NA
+ATOM      4  C           0      15.681   9.616  79.197  0.00  0.00     0.102 A 
+ATOM      5  C           0      17.697  10.911  78.887  0.00  0.00    -0.015 A 
+ATOM      6  C           0      16.993   9.716  78.735  0.00  0.00     0.040 A 
+ATOM      7  C           0      19.053  11.014  78.409  0.00  0.00     0.043 A 
+ATOM      8  C           0      15.073  10.710  79.812  0.00  0.00     0.057 A 
+ATOM      9  C           0      17.088  12.005  79.503  0.00  0.00     0.014 A 
+ATOM     10  C           0      19.547  11.405  77.182  0.00  0.00     0.051 A 
+ATOM     11  C           0      15.776  11.905  79.964  0.00  0.00     0.026 A 
+ATOM     12  C           0      21.452  10.990  78.188  0.00  0.00     0.174 A 
+ATOM     13  C           0      18.749  11.829  76.014  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      14.846   8.090  78.982  0.00  0.00     0.260 S 
+ATOM     15  O           0      14.500   7.563  80.293  0.00  0.00    -0.200 OA
+ATOM     16  O           0      13.800   8.299  77.992  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      16.063   7.106  78.297  0.00  0.00    -0.313 N 
+ATOM     18  H           0      17.009   7.499  78.214  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      15.986   5.644  78.428  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      17.094   5.155  79.342  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      17.308   6.107  80.376  0.00  0.00    -0.399 OA
+ATOM     22  H           0      17.145   5.653  81.220  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      22.779  10.836  78.485  0.00  0.00    -0.306 N 
+ATOM     24  C           0      23.523   9.645  78.429  0.00  0.00     0.219 C 
+ATOM     25  O           0      23.130   8.528  78.108  0.00  0.00    -0.274 OA
+ATOM     26  C           0      24.962   9.866  78.826  0.00  0.00     0.117 C 
+ATOM     27  H           0      23.257  11.686  78.773  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:      -6.4      3.786      5.390
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      24.381  12.965  77.431  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      18.713  16.612  75.669  0.00  0.00    -0.049 SA
+ATOM      3  N           0      17.367  17.240  77.784  0.00  0.00    -0.228 NA
+ATOM      4  C           0      21.665  13.185  77.227  0.00  0.00     0.102 A 
+ATOM      5  C           0      20.532  15.319  77.244  0.00  0.00    -0.015 A 
+ATOM      6  C           0      20.485  13.927  77.171  0.00  0.00     0.040 A 
+ATOM      7  C           0      19.312  16.086  77.186  0.00  0.00     0.043 A 
+ATOM      8  C           0      22.892  13.836  77.358  0.00  0.00     0.057 A 
+ATOM      9  C           0      21.759  15.969  77.374  0.00  0.00     0.014 A 
+ATOM     10  C           0      18.468  16.512  78.191  0.00  0.00     0.051 A 
+ATOM     11  C           0      22.939  15.228  77.432  0.00  0.00     0.026 A 
+ATOM     12  C           0      17.392  17.355  76.475  0.00  0.00     0.174 A 
+ATOM     13  C           0      18.636  16.262  79.637  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      21.546  11.440  77.127  0.00  0.00     0.260 S 
+ATOM     15  O           0      20.138  11.075  77.072  0.00  0.00    -0.200 OA
+ATOM     16  O           0      22.444  10.999  76.071  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      22.183  10.947  78.633  0.00  0.00    -0.313 N 
+ATOM     18  H           0      21.608  11.097  79.471  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      23.128   9.824  78.698  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      22.379   8.516  78.523  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      23.269   7.428  78.740  0.00  0.00    -0.399 OA
+ATOM     22  H           0      24.171   7.772  78.633  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      16.489  18.000  75.673  0.00  0.00    -0.306 N 
+ATOM     24  C           0      16.334  19.390  75.528  0.00  0.00     0.219 C 
+ATOM     25  O           0      16.969  20.279  76.084  0.00  0.00    -0.274 OA
+ATOM     26  C           0      15.234  19.728  74.550  0.00  0.00     0.117 C 
+ATOM     27  H           0      15.878  17.391  75.136  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:      -6.1      4.180      8.056
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      13.530  11.168  79.823  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      20.393  10.163  79.175  0.00  0.00    -0.049 SA
+ATOM      3  N           0      21.309  11.538  77.187  0.00  0.00    -0.228 NA
+ATOM      4  C           0      15.667  10.182  78.434  0.00  0.00     0.102 A 
+ATOM      5  C           0      17.887  11.111  78.640  0.00  0.00    -0.015 A 
+ATOM      6  C           0      17.016  10.178  78.080  0.00  0.00     0.040 A 
+ATOM      7  C           0      19.282  11.107  78.274  0.00  0.00     0.043 A 
+ATOM      8  C           0      15.190  11.121  79.349  0.00  0.00     0.057 A 
+ATOM      9  C           0      17.410  12.049  79.556  0.00  0.00     0.014 A 
+ATOM     10  C           0      19.948  11.765  77.261  0.00  0.00     0.051 A 
+ATOM     11  C           0      16.061  12.054  79.910  0.00  0.00     0.026 A 
+ATOM     12  C           0      21.654  10.709  78.147  0.00  0.00     0.174 A 
+ATOM     13  C           0      19.345  12.676  76.266  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      14.619   8.985  77.700  0.00  0.00     0.260 S 
+ATOM     15  O           0      13.898   8.292  78.757  0.00  0.00    -0.200 OA
+ATOM     16  O           0      13.877   9.644  76.637  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      15.740   7.904  76.999  0.00  0.00    -0.313 N 
+ATOM     18  H           0      16.615   7.723  77.506  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      15.268   6.817  76.129  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      15.308   7.269  74.681  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      14.005   7.666  74.274  0.00  0.00    -0.399 OA
+ATOM     22  H           0      13.523   6.858  74.031  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      22.904  10.226  78.427  0.00  0.00    -0.306 N 
+ATOM     24  C           0      24.120  10.923  78.319  0.00  0.00     0.219 C 
+ATOM     25  O           0      24.292  12.082  77.958  0.00  0.00    -0.274 OA
+ATOM     26  C           0      25.294  10.062  78.718  0.00  0.00     0.117 C 
+ATOM     27  H           0      22.932   9.261  78.745  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:      -6.1      4.273      7.694
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      16.959  18.057  74.663  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      21.551  13.557  77.343  0.00  0.00    -0.049 SA
+ATOM      3  N           0      20.518  11.190  77.450  0.00  0.00    -0.228 NA
+ATOM      4  C           0      17.750  16.382  76.671  0.00  0.00     0.102 A 
+ATOM      5  C           0      19.214  14.499  76.288  0.00  0.00    -0.015 A 
+ATOM      6  C           0      18.453  15.280  77.157  0.00  0.00     0.040 A 
+ATOM      7  C           0      19.940  13.360  76.791  0.00  0.00     0.043 A 
+ATOM      8  C           0      17.808  16.703  75.315  0.00  0.00     0.057 A 
+ATOM      9  C           0      19.273  14.821  74.932  0.00  0.00     0.014 A 
+ATOM     10  C           0      19.564  12.039  76.924  0.00  0.00     0.051 A 
+ATOM     11  C           0      18.570  15.922  74.445  0.00  0.00     0.026 A 
+ATOM     12  C           0      21.606  11.881  77.708  0.00  0.00     0.174 A 
+ATOM     13  C           0      18.252  11.464  76.560  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      16.812  17.328  77.810  0.00  0.00     0.260 S 
+ATOM     15  O           0      16.988  18.737  77.495  0.00  0.00    -0.200 OA
+ATOM     16  O           0      15.472  16.763  77.850  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      17.594  16.992  79.290  0.00  0.00    -0.313 N 
+ATOM     18  H           0      18.594  17.216  79.367  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      16.834  17.024  80.547  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      16.143  18.367  80.691  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      17.113  19.406  80.637  0.00  0.00    -0.399 OA
+ATOM     22  H           0      16.653  20.237  80.840  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      22.783  11.422  78.235  0.00  0.00    -0.306 N 
+ATOM     24  C           0      23.998  11.240  77.552  0.00  0.00     0.219 C 
+ATOM     25  O           0      24.233  11.454  76.368  0.00  0.00    -0.274 OA
+ATOM     26  C           0      25.080  10.720  78.467  0.00  0.00     0.117 C 
+ATOM     27  H           0      22.753  11.197  79.226  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:      -6.1      3.840      6.726
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      16.424   9.664  76.694  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      18.333  16.352  76.297  0.00  0.00    -0.049 SA
+ATOM      3  N           0      20.901  16.557  76.507  0.00  0.00    -0.228 NA
+ATOM      4  C           0      17.459  11.913  77.851  0.00  0.00     0.102 A 
+ATOM      5  C           0      18.555  13.643  76.570  0.00  0.00    -0.015 A 
+ATOM      6  C           0      18.118  13.141  77.795  0.00  0.00     0.040 A 
+ATOM      7  C           0      19.237  14.912  76.513  0.00  0.00     0.043 A 
+ATOM      8  C           0      17.236  11.187  76.680  0.00  0.00     0.057 A 
+ATOM      9  C           0      18.332  12.918  75.400  0.00  0.00     0.014 A 
+ATOM     10  C           0      20.579  15.217  76.604  0.00  0.00     0.051 A 
+ATOM     11  C           0      17.673  11.690  75.455  0.00  0.00     0.026 A 
+ATOM     12  C           0      19.795  17.249  76.344  0.00  0.00     0.174 A 
+ATOM     13  C           0      21.683  14.254  76.794  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      16.930  11.333  79.418  0.00  0.00     0.260 S 
+ATOM     15  O           0      17.625  12.087  80.449  0.00  0.00    -0.200 OA
+ATOM     16  O           0      15.475  11.303  79.406  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      17.512   9.727  79.424  0.00  0.00    -0.313 N 
+ATOM     18  H           0      17.066   9.051  78.791  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      18.917   9.456  79.760  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      19.034   8.081  80.390  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      20.309   7.528  80.083  0.00  0.00    -0.399 OA
+ATOM     22  H           0      20.182   6.573  79.954  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      19.669  18.605  76.205  0.00  0.00    -0.306 N 
+ATOM     24  C           0      20.625  19.491  75.680  0.00  0.00     0.219 C 
+ATOM     25  O           0      21.743  19.223  75.251  0.00  0.00    -0.274 OA
+ATOM     26  C           0      20.127  20.916  75.683  0.00  0.00     0.117 C 
+ATOM     27  H           0      18.782  18.990  76.520  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:      -5.9      3.332      7.782
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      12.604  10.404  78.444  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      19.368  11.822  77.567  0.00  0.00    -0.049 SA
+ATOM      3  N           0      20.810  10.117  78.869  0.00  0.00    -0.228 NA
+ATOM      4  C           0      15.008  11.230  79.446  0.00  0.00     0.102 A 
+ATOM      5  C           0      17.116  10.566  78.470  0.00  0.00    -0.015 A 
+ATOM      6  C           0      16.402  11.270  79.439  0.00  0.00     0.040 A 
+ATOM      7  C           0      18.557  10.607  78.464  0.00  0.00     0.043 A 
+ATOM      8  C           0      14.328  10.485  78.482  0.00  0.00     0.057 A 
+ATOM      9  C           0      16.436   9.822  77.506  0.00  0.00     0.014 A 
+ATOM     10  C           0      19.484   9.796  79.087  0.00  0.00     0.051 A 
+ATOM     11  C           0      15.042   9.781  77.512  0.00  0.00     0.026 A 
+ATOM     12  C           0      20.869  11.168  78.082  0.00  0.00     0.174 A 
+ATOM     13  C           0      19.187   8.636  79.952  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      14.164  12.136  80.685  0.00  0.00     0.260 S 
+ATOM     15  O           0      13.208  11.251  81.334  0.00  0.00    -0.200 OA
+ATOM     16  O           0      15.166  12.822  81.486  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      13.307  13.293  79.767  0.00  0.00    -0.313 N 
+ATOM     18  H           0      12.346  13.065  79.481  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      13.604  14.723  79.925  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      14.371  15.222  78.715  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      14.354  14.226  77.700  0.00  0.00    -0.399 OA
+ATOM     22  H           0      14.143  13.382  78.133  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      21.988  11.807  77.621  0.00  0.00    -0.306 N 
+ATOM     24  C           0      23.109  11.213  77.017  0.00  0.00     0.219 C 
+ATOM     25  O           0      23.297  10.022  76.790  0.00  0.00    -0.274 OA
+ATOM     26  C           0      24.148  12.239  76.636  0.00  0.00     0.117 C 
+ATOM     27  H           0      21.987  12.817  77.738  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL
+MODEL 10
+REMARK VINA RESULT:      -5.7      3.891      6.709
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0      18.229   7.184  80.272  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      18.031  12.711  76.035  0.00  0.00    -0.049 SA
+ATOM      3  N           0      17.297  14.812  77.350  0.00  0.00    -0.228 NA
+ATOM      4  C           0      16.819   9.118  78.952  0.00  0.00     0.102 A 
+ATOM      5  C           0      17.799  11.234  78.322  0.00  0.00    -0.015 A 
+ATOM      6  C           0      16.703  10.372  78.353  0.00  0.00     0.040 A 
+ATOM      7  C           0      17.679  12.531  77.703  0.00  0.00     0.043 A 
+ATOM      8  C           0      18.032   8.726  79.520  0.00  0.00     0.057 A 
+ATOM      9  C           0      19.011  10.842  78.890  0.00  0.00     0.014 A 
+ATOM     10  C           0      17.308  13.750  78.232  0.00  0.00     0.051 A 
+ATOM     11  C           0      19.127   9.588  79.489  0.00  0.00     0.026 A 
+ATOM     12  C           0      17.662  14.382  76.162  0.00  0.00     0.174 A 
+ATOM     13  C           0      16.927  14.013  79.635  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0      15.411   8.075  78.959  0.00  0.00     0.260 S 
+ATOM     15  O           0      15.372   7.359  80.225  0.00  0.00    -0.200 OA
+ATOM     16  O           0      14.268   8.879  78.553  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0      15.775   6.967  77.712  0.00  0.00    -0.313 N 
+ATOM     18  H           0      16.247   6.091  77.969  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0      14.930   6.909  76.511  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0      15.461   7.873  75.466  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0      14.755   9.104  75.555  0.00  0.00    -0.399 OA
+ATOM     22  H           0      14.324   9.248  74.696  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      17.783  15.110  75.009  0.00  0.00    -0.306 N 
+ATOM     24  C           0      18.708  16.137  74.754  0.00  0.00     0.219 C 
+ATOM     25  O           0      19.573  16.573  75.507  0.00  0.00    -0.274 OA
+ATOM     26  C           0      18.541  16.707  73.366  0.00  0.00     0.117 C 
+ATOM     27  H           0      17.126  14.864  74.273  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6
+ENDMDL

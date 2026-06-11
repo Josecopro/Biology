@@ -1,0 +1,51 @@
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: S_2  and  N_8 
+REMARK    2  A    between atoms: S_2  and  C_11 
+REMARK    3  A    between atoms: O_6  and  C_20 
+REMARK    4  A    between atoms: N_8  and  C_17 
+REMARK    5  A    between atoms: N_10  and  C_21 
+REMARK       I    between atoms: N_10  and  C_23 
+REMARK    6  A    between atoms: C_17  and  C_20 
+ROOT
+ATOM      1 Cl           0       4.085  -2.576  -0.622  0.00  0.00    -0.083 Cl
+ATOM      2  S           0      -2.589  -1.139   0.765  0.00  0.00    -0.049 SA
+ATOM      3  N           0      -3.423   0.772  -0.763  0.00  0.00    -0.228 NA
+ATOM      4  C           0       2.169  -0.882   0.341  0.00  0.00     0.102 A 
+ATOM      5  C           0      -0.127  -0.963  -0.406  0.00  0.00    -0.015 A 
+ATOM      6  C           0       0.863  -0.396   0.396  0.00  0.00     0.040 A 
+ATOM      7  C           0      -1.477  -0.460  -0.349  0.00  0.00     0.043 A 
+ATOM      8  C           0       2.485  -1.936  -0.517  0.00  0.00     0.057 A 
+ATOM      9  C           0       0.189  -2.017  -1.263  0.00  0.00     0.014 A 
+ATOM     10  C           0      -2.097   0.538  -1.072  0.00  0.00     0.051 A 
+ATOM     11  C           0       1.495  -2.503  -1.319  0.00  0.00     0.026 A 
+ATOM     12  C           0      -3.789  -0.054   0.192  0.00  0.00     0.174 A 
+ATOM     13  C           0      -1.478   1.364  -2.129  0.00  0.00     0.072 C 
+ENDROOT
+BRANCH   4  14
+ATOM     14  S           0       3.371  -0.133   1.373  0.00  0.00     0.260 S 
+ATOM     15  O           0       2.707   0.844   2.222  0.00  0.00    -0.200 OA
+ATOM     16  O           0       4.153  -1.199   1.980  0.00  0.00    -0.200 OA
+BRANCH  14  17
+ATOM     17  N           0       4.351   0.694   0.245  0.00  0.00    -0.313 N 
+ATOM     18  H           0       5.163   0.197  -0.142  0.00  0.00     0.172 HD
+BRANCH  17  19
+ATOM     19  C           0       3.765   1.730  -0.617  0.00  0.00     0.158 C 
+BRANCH  19  20
+ATOM     20  C           0       4.826   2.753  -0.978  0.00  0.00     0.184 C 
+BRANCH  20  21
+ATOM     21  O           0       5.302   3.379   0.207  0.00  0.00    -0.399 OA
+ATOM     22  H           0       5.973   4.028  -0.063  0.00  0.00     0.209 HD
+ENDBRANCH  20  21
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH  14  17
+ENDBRANCH   4  14
+BRANCH  12  23
+ATOM     23  N           0      -5.018  -0.154   0.787  0.00  0.00    -0.306 N 
+ATOM     24  C           0      -6.159   0.614   0.498  0.00  0.00     0.219 C 
+ATOM     25  O           0      -6.271   1.510  -0.332  0.00  0.00    -0.274 OA
+ATOM     26  C           0      -7.333   0.215   1.359  0.00  0.00     0.117 C 
+ATOM     27  H           0      -5.090  -0.865   1.510  0.00  0.00     0.171 HD
+ENDBRANCH  12  23
+TORSDOF 6

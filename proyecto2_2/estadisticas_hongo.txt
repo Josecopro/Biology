@@ -1,0 +1,30 @@
+============================================
+  ESTADÍSTICAS DE DOCKING: HONGO
+============================================
+
+Total ligandos en CSV        : 997
+Con score                    : 996 (de 996.000 numéricos)
+Sin score (NA)               : 0
+
+--- Scores (kcal/mol) ---
+Mejor (más negativo)         : -9.788
+Peor  (menos negativo)       : -0.854
+Media                        : -5.951
+Desviación estándar          : 0.820
+Mediana                      : -6.010
+Percentil 25                 : -6.491
+Percentil 75                 : -5.536
+
+--- TOP 10 MEJORES SCORES ---
+  20887 -> -9.788 kcal/mol
+  19532 -> -8.251 kcal/mol
+  23806 -> -7.947 kcal/mol
+  30977 -> -7.896 kcal/mol
+  33270 -> -7.853 kcal/mol
+  17495 -> -7.840 kcal/mol
+  17328 -> -7.678 kcal/mol
+  15325 -> -7.635 kcal/mol
+  19771 -> -7.627 kcal/mol
+  16475 -> -7.618 kcal/mol
+
+============================================
